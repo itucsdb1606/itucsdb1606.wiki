@@ -1,3 +1,5 @@
+![logo](https://s10.postimg.org/gwkc4r0k9/logo.jpg)
+
 _ConnectLife_ wiki dökümantasyonuna hoş geldiniz!
 
 _ConnectLife_ insanların iş deneyimlerini paylaşabileceği, firmalar ve iş ilanlarını görüntüleyebileceği, sosyal çevre ve iş arkadaşları ile bağlantı sağlayabileceği yenilikçi bir platformdur. LinkedIn gibi popüler platformlarla benzer bir şekilde çalışan ve profesyonel iş hayatını kolaylaştırmayı hedefleyen bu web uygulamasında ayrıca kişisel bağlantılarınızı paylaşabilir ve sosyal deneyim yaşayabilirsiniz.
