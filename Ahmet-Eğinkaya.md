@@ -6,4 +6,8 @@ Projemizin ikinci aşamasında dağıtımını daha önce yaptığımız varlık
 -Projemizde kullanacağımız şirketler bölümünü bu kısımda oluşturdum.İçeriği dinamik olacak şekilde yazdım.Her şirket için şirket adı, şirket logosu, çalışma alanı, şirketin lokasyonu ve şirketin kuruluş yılını içeren bölgelerini oluşturdum. 
 ![ekran resmi](http://i.hizliresim.com/A3dz5Q.png)
 
-Html yapısını oluştururken home.html dosyasındaki template yapılarını kullandım. Dosya içerisinde {% block .. %} yapılarından faydalandım. 
+Html yapısını oluştururken home.html dosyasındaki template yapılarını kullandım. Dosya içerisinde {% block .. %} yapılarından faydalandım. Template'in içeriği manuel olarak dolduruldu ancak daha sonra veritabanımızı oluşturduğumuzda bu bilgiler veritabanından dinamik olarak alınacaktır.
+
+### home.html
+Ana sayfa da Populer Şirketler adı altında önemli bir kaç şirketin genel bilgilerinin tutulacağı kısım eklendi. Şu an için rastgele doldurulmuş olan kısım daha sonra düzenlenecektir.
+![ekran2](http://i.hizliresim.com/J3yDPB.png)
