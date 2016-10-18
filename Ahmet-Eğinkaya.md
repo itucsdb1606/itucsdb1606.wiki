@@ -5,3 +5,5 @@ Projemizin ikinci aşamasında dağıtımını daha önce yaptığımız varlık
 ### sirketler.html
 -Projemizde kullanacağımız şirketler bölümünü bu kısımda oluşturdum.İçeriği dinamik olacak şekilde yazdım.Her şirket için şirket adı, şirket logosu, çalışma alanı, şirketin lokasyonu ve şirketin kuruluş yılını içeren bölgelerini oluşturdum. 
 ![ekran resmi](http://i.hizliresim.com/A3dz5Q.png)
+
+Html yapısını oluştururken home.html dosyasındaki template yapılarını kullandım. Dosya içerisinde {% block .. %} yapılarından faydalandım. 
