@@ -19,3 +19,19 @@ Ana sayfa da üniversiteler hakkındaki son haberlerin gösterildiği bir bölü
 ### universiteler.css
 
 universiteler.html dosyasının css stilleri için bu dosyayı oluşturdum ama Kullandığım stiller Anasayfa ile uyumlu olduğu için stil verilerini **home.css** dosyasından alıyorum. İleride proje geliştirdikçe bu dosyayı kullanmayı amaçlıyorum.
+
+## **Ara Aşama 3**
+
+Bu aşamada varlıklarım için **CREATE TABLE** ve **INSERT INTO** metodlarını ekledim. Bunun için varlıklarım olan üniversiteler için database oluşturdum. Local olarak vagrant database ve virtual box programlarını kullandım. Ayrıca Bluemix üzerinde de ElephantSQL eklentisini kurarak Database'imizi çalıştırdık. Kendi üniversiteler varlığım için yeni bir python sayfası oluşturdum ve html sayfasında bilgilerin databaseden okunması için bazı düzenlemeler yaptım.
+
+##University.py
+
+Burada öncelikle University isimli bir class oluşturdum. Bu class, University tablosundaki üniversite adı, kuruluş tarihi, lokasyon bilgisi, kısa bilgi ve fotoğraf gibi verileri tutuyor. _init_universities_db_ fonksiyonu University varlığım için, **CREATE TABLE** metodunu kullanarak tablo oluşturuyor. _insert_university_ fonksiyonu ise **INSERT INTO** metodunu kullanarak yaratılan bu tabloyu verilen başlangıç değerlerinin atamasını yapıyor. Son olarak _get_university_page_ fonksiyonu ana fonksiyon gibi çalışıp başlangıç bağlantılarını yaptıktan sonra _init_universities_db_ ve _insert_university_ fonksiyonlarını çağırarak tablo oluşturulmasını ve içlerinin doldurulmasını sağlıyor.
+
+##Server.py
+
+Bu sayfaya **ElephantSQL** ile ilgili kodlar eklendi. Gereklikli host ve port bilgileri sağlandı. Yerel database portumuz 5432 olduğu için bağlantılar bu porta göre ayarlandı. Data sonra kendi varlığım olan universiler altında _get_niversity_page_ fonksiyonu çağrıldı.
+
+##universiteler.html
+
+Burada daha onca elle eklenmiş olan üniversiteler bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu. 
