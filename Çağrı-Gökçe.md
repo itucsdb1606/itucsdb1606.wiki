@@ -35,3 +35,14 @@ Html yapısını oluştururken home.html dosyasında hazırlanmış _Jinja 2_ te
 
 **gruplar.css** - Gruplar.html template dosyasının _css_ stillerini bu bölümde yazmak üzere bu dosyayı oluşturdum. Ancak sayfa içinde yaptığım stil düzenlemeleri ana tema ile uyumlu olduğundan ve inline _<style>_ tagları ile ufak değişiklikleri yapmayı tercih ettiğimden dolayı bu dosyanın kullanımına gerek kalmadı. İleride yapılabilecek değişiklikler için grup reposunda saklanmaya devam ediyor.
 
+
+## Ara Aşama 3
+Bu aşamada öncelikle gerekli kurulumları yaptım. Vagrant ve virtualbox kurulumunu yaptıktan sonra vagrant ile ilgili bağlantı hatası aldım. Postgresql'i kurmayı denedim ve localhost'u bu şekilde çalıştırabildim. Ardından pgAdmin 3 programını kurarak veritabanı üzerinde yapılan değişiklikleri gözlemledim. Proje içerisindeki SQL hazırlama komutunu proje takımım ile birlikte ekledim. Bluemix ile veritabanı bağlantısı da bu aşamada yapıldı. Dosyalar üzerinde yapılan değişiklikler maddeler halinde açıklanmıştır.
+
+**server.py** - Veritabanı bağlantısını bu dosya içerisinde proje grubu ile birlikte düzenledik. Benim bölümüm olan Gruplar web adresi için veritabanını oluşturan "/gruplar/initdb" web adresi için bağlantıyı oluşturdum. Bu bağlantı içerisinde veritabanında gruplar tablosunu oluşturan ve bu tabloya örnek değer atayan fonksiyonu ekledim. Sonrasında "/gruplar" adresi için SELECT query'si ile bu tablodan okunan değerleri html dosyasına gönderdim.
+
+**gruplar.py** - Bu dosya içerisinde gruplar tablosunu oluşturan ve tabloyu örnek veriler ile dolduran fonksiyonları hazırladım. "CREATE TABLE" query'si ile Gruplar tablosunu oluşturdum ve "INSERT" query'si ile bu tabloya örnek değerleri ekledim. Bu bölümdeki fonksiyonlar çalıştırıldığında oluşan tabloyu PgAdmin3 ile gözlemledim.
+
+![gruplar](https://s12.postimg.org/fg0ez9fal/gruplar.jpg)
+
+**gruplar.html** - Bu dosya içerisinde Gruplar tablosundan alınan bilgileri dinamik olarak listeledim. Bunu yapmak için Jinja2 fonksiyonlarından {% for ... in Gruplar %} yapısını kullandım. Bu aşama sonunda "/gruplar" adresinde dinamik olarak listelenmiş grup bilgileri ve resimleri oluştu. 
