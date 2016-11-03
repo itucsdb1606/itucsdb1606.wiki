@@ -46,3 +46,19 @@ Bu aşamada öncelikle gerekli kurulumları yaptım. Vagrant ve virtualbox kurul
 ![gruplar](https://s12.postimg.org/fg0ez9fal/gruplar.jpg)
 
 **gruplar.html** - Bu dosya içerisinde Gruplar tablosundan alınan bilgileri dinamik olarak listeledim. Bunu yapmak için Jinja2 fonksiyonlarından {% for ... in Gruplar %} yapısını kullandım. Bu aşama sonunda "/gruplar" adresinde dinamik olarak listelenmiş grup bilgileri ve resimleri oluştu. 
+
+## Ara Aşama 4
+
+Bu bölümde gerçeklediğim varlık olan Gruplar için istenen ekleme(INSERT), silme(DELETE), güncelleme(UPDATE) ve seçme(SELECT ve SEARCH) işlemlerini uyguladım. Bunun için öncelikle veritabanı query komutları içeren fonksiyonlar hazırladım ve @app.route yönlendirmelerimin altında bu fonksiyonları çağırdım. Gruplar sayfasında Ekle ve Ara fonksiyonları, Güncelleme sayfasında Silme ve Güncelleme işlemleri yapıldı. Bu aşamada yapılan işlemler maddeler halinde yazılmıştır.
+
+Ekleme(INSERT) - Ekleme işlemi /gruplar.html sayfası içerisindeki form ile yapılmaktadır.Bunun için öncelikle gruplar.py dosyasında "INSERT" querysi içeren add_gruplar fonksiyonu oluşturdum ve bunu server.py'daki /gruplar route'u içinde çağırdım. Bu route'da önceden form bulunmadığından POST metodunu ekledim. Kullanıcılardan aldığım input verilerini önce Gruplar adlı bir nesneye atarak hazırladığım fonksiyona gönderdim. Ekleme işlemi sonucunda veritabanı tablosunda yeni bir kayıt oluşturdum ve gruplar sayfasında listelendi.
+
+ ![grup ekle](https://s22.postimg.org/kxlwaoaap/grupekle.jpg)
+
+Güncelleme(UPDATE) - Güncelleme işleminin yapılması için öncelikle /gruplar/<grup_id> route'si ve grup_guncelle isimli bir html sayfası oluşturdum. Gruplar sayfasında kayıtlar listelenirken grup güncellemesini yapılacağı bir link ekledim. 
+
+
+
+
+
+
