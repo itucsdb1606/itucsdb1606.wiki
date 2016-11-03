@@ -39,6 +39,11 @@ Burada daha onca elle eklenmiş olan üniversiteler bilgilerini, artık database
 ## **Ara Aşama 3**
 Add, Delete, Update ve Search metodlari eklendi.
 
-![ADD metodu](http://i.hizliresim.com/40BXV0.png)
+**ADD Metodu**
+![ADD metodu](http://i.hizliresim.com/PQLmAQ.png)
+
+**SEARCH Metodu**
 ![SEARCH metodu](http://i.hizliresim.com/40BXQQ.png)
+
+**UPDATE ve DELETE Metodu**
 ![UPDATE ve DELETE metodlari](http://i.hizliresim.com/B8p3g9.png)
