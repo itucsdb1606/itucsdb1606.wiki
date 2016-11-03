@@ -51,14 +51,24 @@ Bu aşamada öncelikle gerekli kurulumları yaptım. Vagrant ve virtualbox kurul
 
 Bu bölümde gerçeklediğim varlık olan Gruplar için istenen ekleme(INSERT), silme(DELETE), güncelleme(UPDATE) ve seçme(SELECT ve SEARCH) işlemlerini uyguladım. Bunun için öncelikle veritabanı query komutları içeren fonksiyonlar hazırladım ve @app.route yönlendirmelerimin altında bu fonksiyonları çağırdım. Gruplar sayfasında Ekle ve Ara fonksiyonları, Güncelleme sayfasında Silme ve Güncelleme işlemleri yapıldı. Bu aşamada yapılan işlemler maddeler halinde yazılmıştır.
 
-Ekleme(INSERT) - Ekleme işlemi /gruplar.html sayfası içerisindeki form ile yapılmaktadır.Bunun için öncelikle gruplar.py dosyasında "INSERT" querysi içeren add_gruplar fonksiyonu oluşturdum ve bunu server.py'daki /gruplar route'u içinde çağırdım. Bu route'da önceden form bulunmadığından POST metodunu ekledim. Kullanıcılardan aldığım input verilerini önce Gruplar adlı bir nesneye atarak hazırladığım fonksiyona gönderdim. Ekleme işlemi sonucunda veritabanı tablosunda yeni bir kayıt oluşturdum ve gruplar sayfasında listelendi.
+**Ekleme(INSERT)** - Ekleme işlemi /gruplar.html sayfası içerisindeki form ile yapılmaktadır.Bunun için öncelikle gruplar.py dosyasında "INSERT" querysi içeren add_gruplar fonksiyonu oluşturdum ve bunu server.py'daki /gruplar route'u içinde çağırdım. Bu route'da önceden form bulunmadığından POST metodunu ekledim. Kullanıcılardan aldığım input verilerini önce Gruplar adlı bir nesneye atarak hazırladığım fonksiyona gönderdim. Ekleme işlemi sonucunda veritabanı tablosunda yeni bir kayıt oluşturdum ve gruplar sayfasında listelendi.
 
  ![grup ekle](https://s22.postimg.org/kxlwaoaap/grupekle.jpg)
 
-Güncelleme(UPDATE) - Güncelleme işleminin yapılması için öncelikle /gruplar/<grup_id> route'si ve grup_guncelle isimli bir html sayfası oluşturdum. Gruplar sayfasında kayıtlar listelenirken grup güncellemesini yapılacağı bir link ekledim. 
+**Güncelleme(UPDATE)** - Güncelleme işleminin yapılması için öncelikle /gruplar/<grup_id> route'si ve grup_guncelle isimli bir html sayfası oluşturdum. Gruplar sayfasında kayıtlar listelenirken grup güncellemesini yapılacağı bir "Duzenle" isimli bir link ekledim. 
 
+![image](https://s14.postimg.org/9gksxx0oh/duzenle.jpg)
 
+Düzenle linkine tıklandığında grup id'si gönderilerek güncelleme sayfası açılıyor. Bu sayfada "UPDATE" querysinin olduğu fonksiyon çalıştırılarak kullanının yapıldığı düzenlemeler veritabanı üzerine kaydediliyor.
 
+![guncelleme](https://s14.postimg.org/d4ol231g1/guncelle.jpg)
 
+**Silme(DELETE)** - Grup güncelleme sayfasına yeni bir form ve button ekledim ve route bölümünde farklı bir post metodu çağırıldığında silme işlemi yapılmasını sağladım. Grup güncelleme sayfasında bulunan Sil butonuna basıldığında düzenlenmekte olan grup siliniyor. Silme ve güncelleme işlemlerini yaparken database sorgusunda grup ID'lerinden faydalandım.
 
+**Arama(SELECT)** - Gruplar tablosunun başlık sütununda arama yapılmasını sağladım. Arama çubuğunu gruplar.html dosyasına ekledim ve /gruplar route'u içerisine yeni bir post kontrol sorgusu ekledim. "Search" olarak gönderilen post metodu sonucunda veritabanındaki grup başlıkları üzerinden arama yapılıyor.
 
+![arama](https://s21.postimg.org/6uh6gh6t3/arama.jpg)
+
+Arama sonuçlarının gösterilmesi için grup_ara.html dosyası oluşturdum. Bulduğum arama sonuçlarını bu sayfaya gönderdim ve listeledim. Aranan sorguyu da sayfaya göndererek "{{Sorgu}} için arama sonucu:" şeklinde kullanıcıyı bilgilendirdim.
+
+![arama](https://s11.postimg.org/ivuxef85v/arama_sonucu.jpg)
