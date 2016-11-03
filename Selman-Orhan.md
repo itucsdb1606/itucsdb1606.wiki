@@ -36,7 +36,7 @@ Bu sayfaya **ElephantSQL** ile ilgili kodlar eklendi. Gereklikli host ve port bi
 
 Burada daha onca elle eklenmiş olan üniversiteler bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu.
 
-## **Ara Aşama 3**
+## **Ara Aşama 4**
 Add, Delete, Update ve Search metodlari eklendi.
 
 **ADD Metodu**
