@@ -14,7 +14,7 @@ Universiteler.html dosyasını hazırlarken home sayfasınında hazırlanmış t
 ### home.html 
 Ana sayfa da üniversiteler hakkındaki son haberlerin gösterildiği bir bölüm ekledim. Yalnız bu bölüm girdisi daha veri tabanımız olmadığından çöp bilgiyle doldurdum. İleride bu bölüme veritabanından dinamik olarak veri aktarılacak. Anasayfada her önemli varlık hakkında bir bölüm oluşturmaya çalıştık, böylelikle önemli varlık hakkında anasayfamızda bilgiler vermeyi hedefliyoruz. Anasayfanın düzenlemesinde proje grubuma yardımcı oldum.
 
-![anasafta resmi](http://i.hizliresim.com/2jVaaq.png)
+![anasayfa resmi](http://i.hizliresim.com/2jVaaq.png)
 
 ### universiteler.css
 
@@ -34,4 +34,11 @@ Bu sayfaya **ElephantSQL** ile ilgili kodlar eklendi. Gereklikli host ve port bi
 
 ##universiteler.html
 
-Burada daha onca elle eklenmiş olan üniversiteler bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu. 
+Burada daha onca elle eklenmiş olan üniversiteler bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu.
+
+## **Ara Aşama 3**
+Add, Delete, Update ve Search metodlari eklendi.
+
+![ADD metodu](http://i.hizliresim.com/40BXV0.png)
+![SEARCH metodu](http://i.hizliresim.com/40BXQQ.png)
+![UPDATE ve DELETE metodlari](http://i.hizliresim.com/B8p3g9.png)
