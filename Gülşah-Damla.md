@@ -11,3 +11,13 @@ Projenin ilk aşamasında grup üyeleri arasında varlık dağılımı yapıldı
 ### **isilanlari.html**
 İşilanları bilgileri, veritabanından dinamik olarak alınacak şekilde düzenlendi. Sayfa dizaynı değiştirildi.
 ![aşama3](https://s11.postimg.org/5wnbs00nn/a_ama3.png)
+## Ara Aşama 4
+İş ilanları varlığı için ekleme (ADD), silme (DELETE), güncelleme (UPDATE), seçme (SEARCH) işlemleri tamamlandı. 
+### ADD ve SEARCH Metodları
+isilanlari.html dosyası içerisindeki form ile ekleme işlemi yapıldı. Arama bölümü de isilanlari.html dosyasına eklendi.
+![aşama4](https://s21.postimg.org/cey94uv1z/a_ama4.png)
+Arama sonuçlarının gösterilmesi için ilan_ara.html dosyası oluşturuldu. Örnek bir ilan arama sonucu: 
+![sonuc](https://s18.postimg.org/ehhb179i1/sonuc.png)
+### UPDATE ve DELETE Metodları
+Güncelleme işleminin yapılması için ilan_guncelle isimli bir html dosyası oluşturuldu. isilanlari.html dosyasına, iş ilanları güncelleme sayfasına geçmek için 'Ilani Duzenle' isimli bir link eklendi.  İş ilanları güncelleme sayfasına güncelleme ve silme işlemleri için yeni bir form ve button eklendi.
+![güncelleme](https://s11.postimg.org/sh25xv1xf/g_ncelleme.png)
