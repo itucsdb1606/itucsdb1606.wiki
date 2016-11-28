@@ -15,11 +15,11 @@ Ana sayfa da Populer Şirketler adı altında önemli bir kaç şirketin genel b
 ##  **ARA AŞAMA 3**
 Vagrant ve virtualbox kurulumunu yapıldı. Proje içerisindeki SQL hazırlama komutunu proje takımım ile birlikte ekledim. Bluemix ile veritabanı bağlantısı da bu aşamada yapıldı. Dosyalar üzerinde yapılan değişiklikler maddeler halinde açıklanmıştır.
 
-**server.py **
+### server.py
 Veritabanı bağlantısını bu dosya içerisinde proje grubu ile birlikte düzenlendi. Benim bölümüm olan Şirketler web adresi için veritabanını oluşturan "/sirketler/initdb" web adresi için bağlantısı oluşturuldu.  Sonrasında "/sirketler" adresi için SELECT query'si ile bu tablodan okunan değerleri html dosyasına gönderildi.
 
-**sirketler.py **
+### sirketler.py
 Bu dosya içerisinde sirket tablosunu oluşturan ve tabloyu örnek veriler ile dolduran fonksiyonlar hazırlandı. Sonra get_sirket_page fonksiyonu ana fonksiyon gibi çalışıp başlangıç bağlantılarını yaptıktan sonra  "CREATE TABLE" query'si ile init_sirket_db ve "INSERT" query'si ile insert_sirket fonksiyonlarını çağırarak tablo oluşturulmasını ve içlerinin doldurulması sağlandı.
 
-**sirketler.html**
+### sirketler.html
 Burada daha onca elle eklenmiş olan sirket bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu.
