@@ -23,3 +23,6 @@ Bu dosya içerisinde sirket tablosunu oluşturan ve tabloyu örnek veriler ile d
 
 ### sirketler.html
 Burada daha onca elle eklenmiş olan sirket bilgilerini, artık databaseden alacak şekilde düzenlendi. Genel gösterim şekli ve tablo dizaynları korundu.
+
+##  **ARA AŞAMA 4**
+Add, Delete, Update ve Search metodlari eklendi.
