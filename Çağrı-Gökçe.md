@@ -77,8 +77,24 @@ Arama sonuçlarının gösterilmesi için grup_ara.html dosyası oluşturdum. Bu
 
 Bu aşamada iki varlığı bir dış anahtar(foreign key) ile bağladım ve INSERT(ekleme),DELETE(silme),UPDATE(güncelleme) ve SELECT(seçme) işlemlerini gerçekleştirdim. Kendi gerçeklediğim varlıklardan olan GRUPLAR varlığına site içerisindeki bir diğer varlık olan KİŞİLER tablosunu işaret eden bir dış anahtar tanımladım. Varlık içerisinde tanımladığım bağıntı aşağıdaki gibidir.
 
- KISILER_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE
+    KISILER_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE
 
-Kisiler_Id isimli bu bağıntı, kişiler tablosunun ID kısmına referans oluşturuyor. Silme ve Güncelleme işlemleri sonucunda tabloları sistemin otomatik güncellemesi için CASCADE komutunu kullandım. Anahtarı ekledikten sonra create ve insert komutlarımı güncelledim. Bu tablonun son hali resimdeki gibi oldu.
+Kisiler_Id isimli bu bağıntı, kişiler tablosunun ID kısmına referans oluşturuyor. Silme ve Güncelleme işlemleri sonucunda tabloları sistemin otomatik güncellemesi için CASCADE komutunu kullandım. Anahtarı ekledikten sonra create ve insert komutlarımı güncelledim. Bu tablonun dış anahtar eklendikten sonraki hali resimdeki gibidir.
 
 ![arama](https://s15.postimg.org/abir11jnf/baginti.jpg)
+
+Dış anahtar bağlantısı tamamlandıktan sonra tablo için yaptığım işlemlere dış anahtarı da ayrıca ekledim. Ödevde belirtildiği gibi kullanıcıya id değeri yerine isim değeri sunulması için Gruplar tablosunun dış anahtarını kullanarak Kişiler tablosuna join işlemi yaptım ve isim değerlerini doğru sütündan aldım. Bu işlem içn kullandığım SQL Query yapısı aşağıdaki gibidir.
+
+    SELECT G.ID,G.BASLIK,G.ZAMAN,G.ACIKLAMA,G.ICERIK,G.RESIM,K.ISIM FROM KISILER AS K RIGHT JOIN GRUPLAR AS G ON G.KISILER_ID = K.ID
+
+Grup ekleme ve güncelleme işlemlerinde de kullanıcıya çoktan seçmeli bir yapı sunulması için Bootstrap içerisindeki Option form kontrol yapısını kullandım. Hedef tablo olan Kişiler tablosundan tüm isimler ve Id değerlerini çektim ve kullanıcının seçtiği isme göre verilen Id değerini kaynak tablodaki dış anahtar için güncellendim. Bu şekilde kullanıcıya id değerleri yerine isim değerleri yansıtıldı ve veritabanı işlemleri doğru bir şekilde tamamlandı. Bu işlem için kullandığım form yapısı ve seçim için kullanılan formun ekran görüntüsü verilmiştir.
+
+    {%for id, isim in kisiler%}
+	    <option value = "{{id}}" >{{isim}}</option>
+    {%endfor%}
+
+![option](https://s16.postimg.org/5ibssuodx/kisi.jpg)
+
+Grupların bağlı olduğu Kişiler üzerinde yapılan bir silme işleminde o kişiye dış anahtarla bağlı grubun dış anahtarı "None" şeklinde değişiyor. Dış anahtar tanımında ON DELETE CASCADE yazıldığından, kişi silindiğinde bağlı gruptaki gerekli dış anahtar da güncelleniyor. Eğer ON DELETE RESTRICT yapısını kullansaydık Kişiler tablosundan kişi silinemezdi. Güncelleme işleminde ise Kişiler tablosunda yaptığımız isim değişiklikleri dış anahtar ile aynı satır bağıntısına denk geldiğinden JOIN querysi sonucunda GRUPLAR için de güncellenmiş oluyor. Eğer ID değerlerini güncellemek istersek ON UPDATE CASCADE yapısından dolayı kişiler tablosunda da güncelleme gerçekleşiyor. Dış anahtar hedefinde yapılan delete işlemi sonucunda oluşan "None" güncellemesinin ekran görüntüsü aşağıda verilmiştir. Update işlemi sonucunda yalnızca isim güncellendiğinden ekran görüntüsü eklenmemiştir.
+
+![silme](https://s17.postimg.org/scn4kpysv/none.jpg)
