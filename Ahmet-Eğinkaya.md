@@ -26,3 +26,19 @@ Burada daha onca elle eklenmiş olan sirket bilgilerini, artık databaseden alac
 
 ##  **ARA AŞAMA 4**
 Add, Delete, Update ve Search metodlari eklendi.
+
+##  **ARA AŞAMA 5**
+Bu aşamada iki varlığın bir dış anahtar ile bağlantısı sağlandı ve bu bağlantıyla birlikte ekleme, silme, güncelleme ve arama fonksiyonlarında gerekli değişiklikler yapıldı.
+### Ekleme
+Yeni bir şirket eklemek istenildiğinde dış anahtar bağıntısı ile bağlantı oluşturulan kişiler tablosundan şirketin ceo'sunun seçilebileceği bir sekme eklendi. 
+![Şirket ekleme](http://i.hizliresim.com/41Lo4J.png)
+### Güncelleme
+Var olan bir şirket bilgileri güncellenmek istenildiğinde şirket bilgilerinin altında bulunan "Şirketi Düzenle" butonuno basılarak şirket güncelleme sayfasına yönlendirilir. Resimdeki sayfada değiştirilmek istenilen bilgiler girildikten sonra "Şirketi Güncelle" butonuna basılarak yeni bilgiler girilmiş olur.
+![Şirket güncelleme](http://i.hizliresim.com/BvZQVj.png)
+### Silme
+Silme işlemi de yukarıdaki resimde görüldüğü üzere, "Şirketi Düzenle" butonuna basıp güncelleme sayfasına aktarıldıktan sonra Şirketi Sil butonuna basılarak şirket silinebilir.
+### Arama
+Arama işlemi sitenin altında bulunan arama bölümünden yapılır. 
+![ara](http://i.hizliresim.com/1VYO2A.png)
+Örnek bir arama sonucu aşağıdaki gibidir.
+![Sonuc](http://i.hizliresim.com/adorjz.png)
