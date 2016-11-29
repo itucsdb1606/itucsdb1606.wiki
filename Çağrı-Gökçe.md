@@ -75,7 +75,7 @@ Arama sonuçlarının gösterilmesi için grup_ara.html dosyası oluşturdum. Bu
 
 ## Ara Aşama 5
 
-Bu aşamada iki varlığı bir dış anahtar(foreign key) ile bağladım ve INSERT(ekleme),DELETE(silme),UPDATE(güncelleme) ve SELECT(seçme) işlemlerini gerçekleştirdim. Kendi gerçeklediğim varlıklardan olan GRUPLAR varlığına site içerisindeki bir diğer varlık olan KİŞİLER tablosunu işaret eden bir dış anahtar tanımladım. Varlık içerisinde tanımladığım bağıntı aşağıdaki gibidir.
+Bu aşamada iki varlığı bir dış anahtar(foreign key) ile bağladım ve INSERT(ekleme), DELETE(silme), UPDATE(güncelleme) ve SELECT(seçme) işlemlerini gerçekleştirdim. Kendi gerçeklediğim varlıklardan olan GRUPLAR varlığına site içerisindeki bir diğer varlık olan KİŞİLER tablosunu işaret eden bir dış anahtar tanımladım. Varlık içerisinde tanımladığım bağıntı aşağıdaki gibidir.
 
     KISILER_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE
 
