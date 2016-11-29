@@ -15,18 +15,6 @@ Sayfanın ana düzeni kisiler.css isimli dosyada belirlenmiştir. Tablo elemanla
 
 Add, delete, update ve search fonksiyonları eklendi.
 
-`def update_sirketler(cursor, id, sirket):`
-            `query="""`
-            `UPDATE SIRKET`
-            `SET NAME=INITCAP(%s),`
-            `DATE=%s,`
-            `LOCATION=INITCAP(%s),`
-            `CEO_ID=%s,`
-            `WORK_AREA=%s,`
-            `PHOTO=%s`
-            `WHERE ID=%s`
-            `"""`
-            `cursor.execute(query,(sirket.name, sirket.date, sirket.location, sirket.ceo_id, sirket.work_area, sirket.photo, id)`)
 
 
 
