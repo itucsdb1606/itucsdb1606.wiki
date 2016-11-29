@@ -50,13 +50,25 @@ Add, Delete, Update ve Search metodlari eklendi.
 
 ## **Ara Aşama 5**
 Bu aşamada iki varlık arasında dış anahtar kullanılarak ekleme-silme-güncelleme ve seçme işlemleri yapıldı ve arayüzler ilgili seçeneğe göre düzeltildi.
+RECTOR_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE
+kodu kullanılarak oluşturalan bu değişken
+
+K.ISIM FROM KISILER AS K RIGHT JOIN UNIVERSITY AS U ON U.RECTOR_ID = K.ID
+kullanılarak sağdan bağlanma yöntemiyle kişiler taplosunun ID değişkenine bağlanıyor. Ekleme, silme, güncelleme gibi işlemler de kişiler tablosundan belirlenen çoklunun isim değişkenini alıyor.
+![UNIVERSITY TAPLOSU](http://i.hizliresim.com/5L8lJl.png)
 
 **ADD Metodu**
 ![ADD METODU](http://i.hizliresim.com/1VYWg1.png)
 
-Bu kısımda Universite taplosuna rector_id dış anahtarı eklendi. Bu dış anahtarla kişiler tablosuna left join yapıldı. Böylelikle kişiler tablosundan Üniversite tablosu için rektor değişkeni alındı.
+Bu kısımda Universite taplosuna rector_id dış anahtarı eklendi. Bu dış anahtarla kişiler tablosuna right join yapıldı. Böylelikle kişiler tablosundan Üniversite tablosu için rektor değişkeni alındı.
 
 **SEARCH Metodu**
 ![SEARCH METODU](http://i.hizliresim.com/1VYWaA.png)
  
 Bu kısımda universite ismine göre arama yapılıyor. Çıkan sonuçta rektör kişinin rektör id'si olarak sonuç bulunuyor.
+
+**UPDATE Metodu**
+
+![Update Metodu](http://i.hizliresim.com/B8p3g9.png)
+
+Bu kısımda add kısmına benzer olarak university_id kullanılarak var olan bir üniversite çoklusu güncelleniyor. Rektör verisi alınırken dış anahtar başvurusu yapılıyor.
