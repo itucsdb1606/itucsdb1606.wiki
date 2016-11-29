@@ -47,3 +47,16 @@ Add, Delete, Update ve Search metodlari eklendi.
 
 **UPDATE ve DELETE Metodu**
 ![UPDATE ve DELETE metodlari](http://i.hizliresim.com/B8p3g9.png)
+
+## **Ara Aşama 5**
+Bu aşamada iki varlık arasında dış anahtar kullanılarak ekleme-silme-güncelleme ve seçme işlemleri yapıldı ve arayüzler ilgili seçeneğe göre düzeltildi.
+
+**ADD Metodu**
+![ADD METODU](http://i.hizliresim.com/1VYWg1.png)
+
+Bu kısımda Universite taplosuna rector_id dış anahtarı eklendi. Bu dış anahtarla kişiler tablosuna left join yapıldı. Böylelikle kişiler tablosundan Üniversite tablosu için rektor değişkeni alındı.
+
+**SEARCH Metodu**
+![SEARCH METODU](http://i.hizliresim.com/1VYWaA.png)
+ 
+Bu kısımda universite ismine göre arama yapılıyor. Çıkan sonuçta rektör kişinin rektör id'si olarak sonuç bulunuyor.
