@@ -72,3 +72,13 @@ Düzenle linkine tıklandığında grup id'si gönderilerek güncelleme sayfası
 Arama sonuçlarının gösterilmesi için grup_ara.html dosyası oluşturdum. Bulduğum arama sonuçlarını bu sayfaya gönderdim ve listeledim. Aranan sorguyu da sayfaya göndererek "{{Sorgu}} için arama sonucu:" şeklinde kullanıcıyı bilgilendirdim.
 
 ![arama](https://s11.postimg.org/ivuxef85v/arama_sonucu.jpg)
+
+## Ara Aşama 5
+
+Bu aşamada iki varlığı bir dış anahtar(foreign key) ile bağladım ve INSERT(ekleme),DELETE(silme),UPDATE(güncelleme) ve SELECT(seçme) işlemlerini gerçekleştirdim. Kendi gerçeklediğim varlıklardan olan GRUPLAR varlığına site içerisindeki bir diğer varlık olan KİŞİLER tablosunu işaret eden bir dış anahtar tanımladım. Varlık içerisinde tanımladığım bağıntı aşağıdaki gibidir.
+
+ KISILER_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE
+
+Kisiler_Id isimli bu bağıntı, kişiler tablosunun ID kısmına referans oluşturuyor. Silme ve Güncelleme işlemleri sonucunda tabloları sistemin otomatik güncellemesi için CASCADE komutunu kullandım. Anahtarı ekledikten sonra create ve insert komutlarımı güncelledim. Bu tablonun son hali resimdeki gibi oldu.
+
+![arama](https://s15.postimg.org/abir11jnf/baginti.jpg)
