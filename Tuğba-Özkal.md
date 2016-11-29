@@ -11,39 +11,58 @@ Kişiler sayfasında kişi listesi html'in temel tablo özellikleri kullanılara
 
 Sayfanın ana düzeni kisiler.css isimli dosyada belirlenmiştir. Tablo elemanları örnek olması amaçlı konulmuştur, proje ilerledikçe detaylı ve anlamlı bağlantılar oluşturulacaktır.
 
+
+# **ARA AŞAMA 3**
+
+CREATE TABLE komutu kullanılarak kişiler tablosu oluşturuldu. Kişiler tablosunun nitelikleri:
+* adı-soyadı
+* yaşı
+* yaşadığı yer
+* nerede çalıştığı
+* okuduğu üniversite
+
+Tabloya INSERT INTO ile 3 çoklu eklendi. Bunlar:
+"""INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
+                   VALUES ('Tugba Ozkal', 'profil1.jpg' ,'Afyonkarahisar', 22, 1, 1);
+                INSERT INTO KISILER (ISIM, MEKAN, YAS, UNIVERSITE, WORK)
+                    VALUES ('Cagri Gokce', 'Ankara', 22, 2, 2);
+                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
+                    VALUES ('Furkan Evirgen', 'profil2.jpg','Istanbul', 26, 2, 1);
+                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
+                    VALUES ('Kemal Hazım Ekenel', 'ekenel.png','Istanbul', 38, 2, 1);
+                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
+                    VALUES ('Jeo Kaeser', 'kaeser.jpg','Almanya', 59, 2, 1);"""
+
 # **ARA AŞAMA 4**
 
 Add, delete, update ve search fonksiyonları eklendi.
-
-update fonksiyonu;
-
-### def update_sirketler(cursor, id, sirket):
-###             query="""
-###             UPDATE SIRKET
-###             SET NAME=INITCAP(%s),
-###             DATE=%s,
-###             LOCATION=INITCAP(%s),
-###             CEO_ID=%s,
-###             WORK_AREA=%s,
-###             PHOTO=%s
-###             WHERE ID=%s
-###             """
-###             cursor.execute(query,(sirket.name, sirket.date, sirket.location, sirket.ceo_id, sirket.work_area, sirket.photo, id))
-
-
 
 
 # **ARA AŞAMA 5**
 
 Bu aşamada dış anahtar özelliği kullanılarak şirketler ve üniversiteler sayfalarıyla bağlantı sağlandı. Bu özelliğe göre yeni kişi ekleme, kişi güncelleme, kişi silme ve kişi arama özellikleri modifiye edilerek yeniden çalışır vaziyete getirildi. Dış anahtarla diğer tablolardan çekilen bilgiler seçenek özelliği kullanılarak ilgili satırda bağlantı sağlanılan tablonun tüm içeriğinin görüntülenmesi sağlandı. 
 
+Kişiler sayfası genel görünüm:
+
 ![Kişiler Sayfası Genel Görünüm](http://i.hizliresim.com/GPvlZy.png)
+
+
+Yeni kişi ekleme sayfası Üniversiteler seçeneği:
 
 ![Yeni Kişi Ekleme Sayfası Üniversiteler Seçeneği](http://i.hizliresim.com/l3kVNk.png)
 
+
+Yeni kişi ekleme şirketler seçeneği:
+
 ![Yeni Kişi Ekleme Sayfası Şirketler Seçeneği](http://i.hizliresim.com/m4GnNV.png)
 
+
+Kişi güncelleme sayfası:
+
 ![Kişi Güncelleme Sayfası](http://i.hizliresim.com/jX4opJ.png)
+
+
+Kişi arama sonucu:
 
 ![Kişi Arama Sonucu](http://i.hizliresim.com/Pn5gzN.png)
 
