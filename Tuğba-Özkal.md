@@ -22,16 +22,10 @@ CREATE TABLE komutu kullanılarak kişiler tablosu oluşturuldu. Kişiler tablos
 * okuduğu üniversite
 
 Tabloya INSERT INTO ile 3 çoklu eklendi. Bunlar:
-"""INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
-                   VALUES ('Tugba Ozkal', 'profil1.jpg' ,'Afyonkarahisar', 22, 1, 1);
-                INSERT INTO KISILER (ISIM, MEKAN, YAS, UNIVERSITE, WORK)
-                    VALUES ('Cagri Gokce', 'Ankara', 22, 2, 2);
-                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
-                    VALUES ('Furkan Evirgen', 'profil2.jpg','Istanbul', 26, 2, 1);
-                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
-                    VALUES ('Kemal Hazım Ekenel', 'ekenel.png','Istanbul', 38, 2, 1);
-                INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK)
-                    VALUES ('Jeo Kaeser', 'kaeser.jpg','Almanya', 59, 2, 1);"""
+* _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Tugba Ozkal', 'profil1.jpg' ,'Afyonkarahisar', 22, 1, 1);_
+* _INSERT INTO KISILER (ISIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Cagri Gokce', 'Ankara', 22, 2, 2);_
+* _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Furkan Evirgen', 'profil2.jpg','Istanbul', 26, 2, 1); INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Kemal Hazım Ekenel', 'ekenel.png','Istanbul', 38, 2, 1);_
+* _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Jeo Kaeser', 'kaeser.jpg','Almanya', 59, 2, 1);_
 
 # **ARA AŞAMA 4**
 
