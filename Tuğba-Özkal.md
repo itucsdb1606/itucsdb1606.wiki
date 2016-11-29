@@ -13,7 +13,7 @@ Sayfanın ana düzeni kisiler.css isimli dosyada belirlenmiştir. Tablo elemanla
 
 
 
-**# ARA AŞAMA 5**
+# **ARA AŞAMA 5**
 
 Bu aşamada dış anahtar özelliği kullanılarak şirketler ve üniversiteler sayfalarıyla bağlantı sağlandı. Bu özelliğe göre yeni kişi ekleme, kişi güncelleme, kişi silme ve kişi arama özellikleri modifiye edilerek yeniden çalışır vaziyete getirildi. Dış anahtarla diğer tablolardan çekilen bilgiler seçenek özelliği kullanılarak ilgili satırda bağlantı sağlanılan tablonun tüm içeriğinin görüntülenmesi sağlandı. 
 
