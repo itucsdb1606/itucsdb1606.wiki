@@ -41,4 +41,5 @@ Silme işlemi de yukarıdaki resimde görüldüğü üzere, "Şirketi Düzenle" 
 Arama işlemi sitenin altında bulunan arama bölümünden yapılır. 
 ![ara](http://i.hizliresim.com/1VYO2A.png)
 Örnek bir arama sonucu aşağıdaki gibidir.
+
 ![Sonuc](http://i.hizliresim.com/adorjz.png)
