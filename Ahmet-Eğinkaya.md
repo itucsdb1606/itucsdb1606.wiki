@@ -28,7 +28,10 @@ Burada daha onca elle eklenmiş olan sirket bilgilerini, artık databaseden alac
 Add, Delete, Update ve Search metodlari eklendi.
 
 ##  **ARA AŞAMA 5**
-Bu aşamada iki varlığın bir dış anahtar ile bağlantısı sağlandı ve bu bağlantıyla birlikte ekleme, silme, güncelleme ve arama fonksiyonlarında gerekli değişiklikler yapıldı.
+Bu aşamada iki varlığın bir dış anahtar ile bağlantısı sağlandı ve bu bağlantıyla birlikte ekleme, silme, güncelleme ve arama fonksiyonlarında gerekli değişiklikler yapıldı.**"SELECT S.ID,S.NAME,S.DATE,S.LOCATION,K.ISIM, S.WORK_AREA,S.PHOTO FROM KISILER AS K RIGHT JOIN SIRKET AS S ON S.CEO_ID = K.ID"** kodu kullanılarak Şirket tablosuna Kişiler tablosunun katılması işlemi gerçeklendi. Düzenlenen tablonun database görüntüsü şu şekildedir:
+![database](http://i.hizliresim.com/2n2znd.png)
+
+Yeni oluşturulan değişken **"CEO_ID INTEGER NOT NULL REFERENCES KISILER(ID) ON DELETE CASCADE ON UPDATE CASCADE DEFAULT 1"**şeklinde tanımlanmıştır.
 ### Ekleme
 Yeni bir şirket eklemek istenildiğinde dış anahtar bağıntısı ile bağlantı oluşturulan kişiler tablosundan şirketin ceo'sunun seçilebileceği bir sekme eklendi. 
 ![Şirket ekleme](http://i.hizliresim.com/41Lo4J.png)
