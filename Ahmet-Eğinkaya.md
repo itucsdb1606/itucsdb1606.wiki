@@ -27,6 +27,28 @@ Burada daha onca elle eklenmiş olan sirket bilgilerini, artık databaseden alac
 ##  **ARA AŞAMA 4**
 Add, Delete, Update ve Search metodlari eklendi.
 
+### Ekleme
+Ekleme işlemi için sayfanın altına ekleme bölümü eklendi. 
+![ekle](http://i.hizliresim.com/Nlq6GP.png)
+
+### Güncelleme
+Güncelleme işlemi için Şirketi Düzenle butonuna basılarak güncelleme sayfasına yönlendirilir. Bu sayfada bilgiler otomatik olarak gelmektedir. Değişiklik yapılan kısım güncellenir.
+
+![düzenle ](http://i.hizliresim.com/X9v73R.png)
+
+Güncelleme Sayfası ekran görüntüsü şekildeki gibidir.
+![güncel](http://i.hizliresim.com/GPYQ46.png)
+### Silme
+Silme işlemi şirket bilgilerini düzenle sekmesi altında şirketi sil butouna basılarak yapılır.
+![güncel](http://i.hizliresim.com/GPYQ46.png)
+### Arama
+Arama işlemi için sitenin altına arama bölümü eklendi. Aranan şirket bu bölüme yazılarak aranır. 
+![ara](http://i.hizliresim.com/1VYO2A.png)
+
+Örnek bir arama sonucu şu şekildedir.  
+
+![sonuc](http://i.hizliresim.com/1Vym7D.png)
+
 ##  **ARA AŞAMA 5**
 Bu aşamada iki varlığın bir dış anahtar ile bağlantısı sağlandı ve bu bağlantıyla birlikte ekleme, silme, güncelleme ve arama fonksiyonlarında gerekli değişiklikler yapıldı.**"SELECT S.ID,S.NAME,S.DATE,S.LOCATION,K.ISIM, S.WORK_AREA,S.PHOTO FROM KISILER AS K RIGHT JOIN SIRKET AS S ON S.CEO_ID = K.ID"** kodu kullanılarak Şirket tablosuna Kişiler tablosunun katılması işlemi gerçeklendi. Düzenlenen tablonun database görüntüsü şu şekildedir:
 ![database](http://i.hizliresim.com/2n2znd.png)
