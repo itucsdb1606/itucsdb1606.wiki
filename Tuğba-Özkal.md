@@ -42,9 +42,11 @@ Kişiler sayfası görünümü:
 ![kisiler sayfasi](http://i.hizliresim.com/jX5r0j.png)
 
 Arama sonucu:
+
 ![arama sonucu](http://i.hizliresim.com/g25pzQ.png)
 
 Kişi güncelleme sayfası:
+
 ![guncelleme](http://i.hizliresim.com/NlqNVN.png)
 
 
