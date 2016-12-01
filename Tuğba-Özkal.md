@@ -31,6 +31,7 @@ Tabloya INSERT INTO ile 3 çoklu eklendi. Bunlar:
 * _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Jeo Kaeser', 'kaeser.jpg','Almanya', 59, 2, 1);_
 
 Örnek kişi çoklusu:
+
 ![kisi](http://i.hizliresim.com/vXEVQR.png)
 
 # **ARA AŞAMA 4**
