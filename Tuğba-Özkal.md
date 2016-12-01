@@ -7,6 +7,9 @@ Kişiler kısmı siteye üye olan isimlerin gösterileceği yerdir. Listede bulu
 
 Profil resmi eklemeyenler için default resim hazırlanmıştır.
 
+Fotoğraf eklemeyenler için Gimp'te çizilen resim:
+![default](http://i.hizliresim.com/X9vNBR.png)
+
 Kişiler sayfasında kişi listesi html'in temel tablo özellikleri kullanılarak hazırlanmıştır. Tablo elemanlari henüz database bağlantısı olmadığı için manuel olarak girilmiştir.
 
 Sayfanın ana düzeni kisiler.css isimli dosyada belirlenmiştir. Tablo elemanları örnek olması amaçlı konulmuştur, proje ilerledikçe detaylı ve anlamlı bağlantılar oluşturulacaktır.
@@ -26,6 +29,9 @@ Tabloya INSERT INTO ile 3 çoklu eklendi. Bunlar:
 * _INSERT INTO KISILER (ISIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Cagri Gokce', 'Ankara', 22, 2, 2);_
 * _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Furkan Evirgen', 'profil2.jpg','Istanbul', 26, 2, 1); INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Kemal Hazım Ekenel', 'ekenel.png','Istanbul', 38, 2, 1);_
 * _INSERT INTO KISILER (ISIM, RESIM, MEKAN, YAS, UNIVERSITE, WORK) VALUES ('Jeo Kaeser', 'kaeser.jpg','Almanya', 59, 2, 1);_
+
+Örnek kişi çoklusu:
+![kisi](http://i.hizliresim.com/vXEVQR.png)
 
 # **ARA AŞAMA 4**
 
