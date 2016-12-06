@@ -21,3 +21,22 @@ Arama sonuçlarının gösterilmesi için ilan_ara.html dosyası oluşturuldu. �
 ### UPDATE ve DELETE Metodları
 Güncelleme işleminin yapılması için ilan_guncelle isimli bir html dosyası oluşturuldu. isilanlari.html dosyasına, iş ilanları güncelleme sayfasına geçmek için 'Ilani Duzenle' isimli bir link eklendi.  İş ilanları güncelleme sayfasına güncelleme ve silme işlemleri için yeni bir form ve button eklendi.
 ![güncelleme](https://s11.postimg.org/sh25xv1xf/g_ncelleme.png)
+## Ara Aşama 5
+Bu aşamada bir dış anahtar ile iki varlığın bağlantısı sağlanıp ekleme, silme, güncelleme ve arama işlemleri gerçekleştirildi. İşilanları varlığında önceden char olarak tanımlanmış olan SIRKETNAME değişkeni integer olarak değiştirilip, şirket tablosunun ID sütununa başvuruldu. ON UPDATE CASCADE ve ON DELETE CASCADE komutlarıyla sirket tablosunun name sütununda yapılacak silme ve güncelleme işlemlerinin isilanlari tablosuna da yansıtılması sağlandı. Oluşturulan değişken:
+**SIRKETNAME INTEGER NOT NULL REFERENCES SIRKET(ID) ON DELETE CASCADE ON UPDATE CASCADE**
+
+İşilanları varlığının veritabanı tablosu aşağıda gösterilmiştir. sirketname değişkenine default değerler atanmıştır.
+
+![table5](https://s18.postimg.org/44w3xcpuh/table5.png)
+
+Isilanlari tablosunun dış anahtarı kullanılarak sirket tablosuna join işlemi yapıldı ve isim değerleri sirket tablosunun name sütunundan alındı. SQL sorgu yapısı:
+
+**SELECT I.ID, S.NAME, I.POZISYON, I.LOKASYON, I.BASVURU, I.TARIH FROM ISILANLARI AS I, SIRKET AS S WHERE((I.SIRKETNAME = S.ID))**
+
+### ADD Metodu
+Yeni bir işilanı ekleme işleminde dış anahtar ile bağlantı oluşturulan sirket tablosundan alınacak şirket ismi için seçenek bölümü eklendi.
+![ilanekle5](https://s18.postimg.org/57dldzci1/ilanekle5.png)
+### UPDATE Metodu
+Bu kısımda add metodundaki gibi seçenek bölümü kullanılarak şirket varlığından alınan farklı bir şirket ismiyle ilan güncellenebilir ve istenilen ilan silinebilir.
+![güncelleme5](https://s17.postimg.org/3nj0meb67/g_ncelleme5.png)
+SEARCH metodunun ekran görüntüsüne ara aşama 4 de yer verilmiştir.
